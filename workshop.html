@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methods Research Workshop in Economic Evaluation in Healthcare &amp; Public Health</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <meta name="description" content="An annual Nordic workshop in Gothenburg on methods for cost-effectiveness analysis and economic evaluation in healthcare and public health. Next workshop: 19–20 May 2027.">
+    <link rel="canonical" href="https://www.msvensson.com/workshop.html">
+    <meta property="og:title" content="Methods Research Workshop in Economic Evaluation in Healthcare &amp; Public Health">
+    <meta property="og:description" content="Annual Nordic methods workshop in Gothenburg. Next workshop: 19–20 May 2027, theme: Economic Evaluation and Time.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.msvensson.com/workshop.html">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+            color: white;
+            padding: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .logo a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+            border-bottom: 2px solid white;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #3498db;
+            text-decoration: none;
+            margin-bottom: 2rem;
+            font-weight: 500;
+        }
+
+        .back-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Top block: what the workshop is and when the next one runs */
+        .workshop-header {
+            background: white;
+            padding: 3rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+        }
+
+        .eyebrow {
+            font-size: 0.85rem;
+            color: #3498db;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            margin-bottom: 0.6rem;
+        }
+
+        .workshop-header h1 {
+            font-size: 2.3rem;
+            line-height: 1.25;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            text-wrap: balance;
+        }
+
+        .workshop-header .series {
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        .meta {
+            display: flex;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 2px solid #e0e0e0;
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .meta-label {
+            font-size: 0.85rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 0.3rem;
+        }
+
+        .meta-value {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .section {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+        }
+
+        .section h2 {
+            font-size: 1.6rem;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #3498db;
+        }
+
+        .section h3 {
+            font-size: 1.15rem;
+            color: #2c3e50;
+            margin: 1.5rem 0 0.5rem;
+        }
+
+        .section p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+            max-width: 70ch;
+        }
+
+        .section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .section a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        .notice {
+            background: #eef6fc;
+            border-left: 4px solid #3498db;
+            padding: 1rem 1.25rem;
+            border-radius: 0 6px 6px 0;
+            color: #2c3e50;
+            margin-top: 1.5rem;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 0.6rem 1.2rem;
+            background: #3498db;
+            color: white !important;
+            text-decoration: none !important;
+            border-radius: 5px;
+            transition: all 0.3s;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .button:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        /* Archive: one <details> block per past workshop */
+        details.year {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        details.year summary {
+            cursor: pointer;
+            padding: 1rem 1.25rem;
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 1.05rem;
+        }
+
+        details.year summary span {
+            font-weight: 400;
+            color: #666;
+            margin-left: 0.5rem;
+        }
+
+        details.year .year-body {
+            padding: 0.5rem 1.25rem 1.5rem;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        table.programme {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0.5rem 0 1rem;
+            font-size: 0.95rem;
+        }
+
+        table.programme td {
+            padding: 0.55rem 0.5rem;
+            border-bottom: 1px solid #eee;
+            vertical-align: top;
+            color: #555;
+        }
+
+        table.programme td.time {
+            white-space: nowrap;
+            color: #666;
+            font-variant-numeric: tabular-nums;
+            width: 8.5rem;
+        }
+
+        table.programme td strong {
+            color: #2c3e50;
+        }
+
+        table.programme tr.break td {
+            color: #999;
+            font-style: italic;
+        }
+
+        table.programme tr.keynote td {
+            background: #eef6fc;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+
+        @media (max-width: 768px) {
+            .workshop-header, .section {
+                padding: 1.5rem;
+            }
+
+            .workshop-header h1 {
+                font-size: 1.7rem;
+            }
+
+            .nav-links {
+                gap: 1rem;
+                margin-top: 1rem;
+            }
+
+            table.programme td.time {
+                width: auto;
+                white-space: normal;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html">Mikael Svensson, Ph.D.</a></div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#team">Team</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="workshop.html">CEA Workshop</a></li>
+                <li><a href="https://pharmaekonomi.substack.com/" target="_blank">Substack</a></li>
+                <li><a href="index.html#teaching">Teaching</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <a href="index.html" class="back-link">← Back to home</a>
+
+        <!-- ============================================
+             NEXT WORKSHOP. Update this block each year.
+             ============================================ -->
+        <div class="workshop-header">
+            <div class="eyebrow">2nd workshop · 19–20 May 2027</div>
+            <h1>Economic Evaluation and Time</h1>
+            <p class="series">Methods Research Workshop in Economic Evaluation in Healthcare &amp; Public Health</p>
+
+            <div class="meta">
+                <div class="meta-item">
+                    <span class="meta-label">Dates</span>
+                    <span class="meta-value">19–20 May 2027, lunch to lunch</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Place</span>
+                    <span class="meta-value">Gothenburg, Sweden</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">Call for abstracts</span>
+                    <span class="meta-value">Opens soon</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>About the workshop</h2>
+            <p>
+                The Methods Research Workshop is an annual lunch-to-lunch meeting in Gothenburg for researchers and practitioners who use and develop methods for cost-effectiveness analysis and economic evaluation of healthcare and public health interventions. It is small and informal. Every presentation is followed by open discussion, and work in progress is welcome.
+            </p>
+            <p>
+                The workshop is aimed in particular at PhD students and early-career researchers in the Nordic countries who want feedback on their work from senior colleagues.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>2027: Economic Evaluation and Time</h2>
+            <p>
+                Time runs through almost every decision in health economic evaluation. It shapes how we discount future costs and health effects, how we choose time horizons, and how we extrapolate survival and treatment effects beyond the trial data. It also shapes how we value interventions whose benefits come many years after the costs, such as early-life and preventive interventions, public health programmes, and potentially curative treatments.
+            </p>
+            <p>
+                Two keynote lectures will address time preferences and discounting. Keynote speakers will be announced here.
+            </p>
+            <p>
+                The workshop is not limited to the theme. We welcome methods work across the full range of economic evaluation, as well as applied studies that use or develop frontier methods.
+            </p>
+
+            <h3>Call for abstracts</h3>
+            <p>
+                The call for abstracts will be posted here shortly, with the submission form and deadline.
+            </p>
+            <!-- When the call opens, replace the paragraph above with:
+            <p>Abstracts can be submitted until DATE.</p>
+            <p><a class="button" href="FORM-URL" target="_blank">Submit an abstract</a></p>
+            -->
+
+            <h3>Travel support</h3>
+            <p>
+                Thanks to support from Handelsbankens forskningsstiftelser, travel and accommodation are reimbursed for PhD students and postdocs.
+            </p>
+
+            <p class="notice">
+                Questions? Contact <a href="mailto:mikael.svensson.2@gu.se">mikael.svensson.2@gu.se</a>.
+            </p>
+        </div>
+
+        <!-- ============================================
+             PREVIOUS WORKSHOPS. To add a year, copy one
+             <details class="year"> block and edit it.
+             Newest year first.
+             ============================================ -->
+        <div class="section" id="previous">
+            <h2>Previous workshops</h2>
+
+            <details class="year">
+                <summary>2026 <span>6–7 May, Ågrenska Villan, Gothenburg</span></summary>
+                <div class="year-body">
+                    <p style="margin-top: 1rem;">
+                        Keynotes: <strong>James Lomas</strong>, Senior Lecturer, University of York, and <strong>Douglas Lundin</strong>, Chief Economist, Dental and Pharmaceutical Benefits Agency (TLV).
+                    </p>
+                    <p>
+                        <a class="button" href="workshop-2026-programme.pdf" target="_blank">Programme (PDF)</a>
+                    </p>
+
+                    <h3>Wednesday 6 May</h3>
+                    <table class="programme">
+                        <tr class="break"><td class="time">12:00 – 13:00</td><td>Lunch</td></tr>
+                        <tr><td class="time">13:00 – 13:10</td><td><strong>Mikael Svensson</strong><br>Introductory welcome</td></tr>
+                        <tr><td class="time">13:10 – 13:50</td><td><strong>Linus Jönsson</strong><br>A Transformer-Based Deep Learning Framework for Economic Evaluation</td></tr>
+                        <tr><td class="time">13:50 – 14:30</td><td><strong>Yancy S Wu</strong><br>Structured Expert Elicitation Outputs for Survival Extrapolations</td></tr>
+                        <tr class="break"><td class="time">14:30 – 14:50</td><td>Coffee</td></tr>
+                        <tr class="keynote"><td class="time">14:50 – 15:30</td><td><strong>Keynote: James Lomas</strong><br>Senior Lecturer, University of York</td></tr>
+                        <tr><td class="time">15:30 – 16:10</td><td><strong>Sara Olofsson</strong><br>Introducing Risk in Economic Evaluation: a GRACE Application</td></tr>
+                        <tr class="break"><td class="time">16:10 – 16:20</td><td>Break</td></tr>
+                        <tr><td class="time">16:20 – 17:00</td><td><strong>Anna Kollerup</strong><br>Update of the Danish Medicines Council's Methodological Guidelines</td></tr>
+                        <tr><td class="time">17:00 – 17:30</td><td><strong>Mikael Svensson</strong><br>Reproducible Cost-Effectiveness Models</td></tr>
+                        <tr class="break"><td class="time">19:00</td><td>Dinner</td></tr>
+                    </table>
+
+                    <h3>Thursday 7 May</h3>
+                    <table class="programme">
+                        <tr><td class="time">9:00 – 9:30</td><td><strong>Gawain Heckley</strong><br>Income-Related Health Inequalities for DCEA: Evidence from Sweden</td></tr>
+                        <tr><td class="time">9:30 – 10:00</td><td><strong>Ge Ge</strong><br>Income-Related Health Inequalities for DCEA: Evidence from Denmark</td></tr>
+                        <tr class="break"><td class="time">10:00 – 10:15</td><td>Coffee</td></tr>
+                        <tr class="keynote"><td class="time">10:15 – 10:55</td><td><strong>Keynote: Douglas Lundin</strong><br>Chief Economist, TLV</td></tr>
+                        <tr><td class="time">11:00 – 11:30</td><td><strong>Kinza Degerlund Maldi</strong><br>Construct Validity and Responsiveness of EQ-5D-3L and EQ-5D-5L</td></tr>
+                        <tr><td class="time">11:30 – 12:00</td><td><strong>Agnes Lind</strong><br>Cost-Effectiveness Analysis of Fewer Falls in MS – A Bayesian Approach</td></tr>
+                        <tr class="break"><td class="time">12:00</td><td>Lunch</td></tr>
+                    </table>
+                </div>
+            </details>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mikael Svensson. All rights reserved.</p>
+    </footer>
+</body>
+</html>
